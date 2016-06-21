@@ -4,9 +4,9 @@
 
 Name:       %{?scl_prefix}nodejs-rimraf
 Version:    2.5.2
-Release:    1%{?dist}
+Release:    2%{?dist}
 Summary:    A deep deletion module for node.js
-License:    MIT
+License:    ISC
 URL:        https://github.com/isaacs/rimraf
 Source0:    http://registry.npmjs.org/rimraf/-/rimraf-%{version}.tgz
 BuildArch:  noarch
@@ -37,6 +37,9 @@ cp -pr bin.js rimraf.js package.json %{buildroot}%{nodejs_sitelib}/rimraf
 %doc LICENSE README.md
 
 %changelog
+* Thu Jun 09 2016 Zuzana Svetlikova <zsvetlik@redhat.com> - 2.5.2-2
+- Resolves: rhbz#1334856 , fixes wrong license
+
 * Sun Feb 14 2016 Zuzana Svetlikova <zsvetlik@redhat.com> - 2.5.2-1
 - Update
 
